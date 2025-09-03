@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            
+        }
+    </style>
+</head>
+<body align="center">
+    <br>
+    <button onclick="reload()">Enter Again</button>
+    
+
+    <script>
+        let a = 10;
+        let b = 5
+      
+
+        // console.log(a+b)
+        // console.log(a-b)
+        // console.log(a/b)
+        // console.log(a*b)
+        // console.log(a%b)
+        
+        // let c=5
+        // c+=3
+        // console.log(c)
+        // a-=2
+        // console.log(a)
+        // console.log(a!=b)
+        // console.log(a<b)
+        // console.log(a>b)
+        // console.log(a==b)
+    
+        // let c=2 
+        // if (c > 5) {
+        //     console.log("C is greater than 5")
+        // } else {
+        //     console.log("C is not greater than 5")
+        // }
+function reload (){
+    location.reload()
+}
+
+        let age= parseInt(prompt("What is your age?"))
+        if (age < 0 || isNaN(age)) {
+          alert("Please enter valid age.")
+        } else  if(age >= 18){
+            alert("You are an adult.")
+        }
+        else{
+            alert("You are not an adult yet and cannot vote.")
+        }
+    </script>
+</body>
+</html>
